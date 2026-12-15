@@ -75,3 +75,4 @@ Both are supported. New installs default to WASAPI shared mode, and ASIO can be 
 VirtualDJ is a product and trademark of Atomix Productions. This page describes the 2024 Pro release line for Windows. Current version numbers, feature availability and licensing terms are set by Atomix Productions and should be confirmed against the vendor's own release announcements.
 
 <!-- m:2369d58281 -->
+
